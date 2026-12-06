@@ -10,7 +10,7 @@
   <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KimunAI — Politica de Privacidad</title>
+    <title data-es="KimunAI — Política de Privacidad" data-en="KimunAI — Privacy Policy">KimunAI — Política de Privacidad</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -32,7 +32,19 @@
         .contact p { margin-bottom: 4px; }
         a { color: #007AFF; text-decoration: none; }
         a:hover { text-decoration: underline; }
-    </style>
+    
+/* === Selector de idioma ES/EN === */
+.lang-switcher { display:flex; align-items:center; gap:.35rem; margin-left:.5rem; list-style:none; }
+.lang-btn {
+  background:none; border:none; cursor:pointer;
+  font-size:.8rem; font-family:inherit; font-weight:400; font-style:italic;
+  padding:.2rem .4rem; border-radius:6px; color:inherit; opacity:.5;
+  transition:opacity .25s; line-height:1; letter-spacing:.05em;
+}
+.lang-btn:hover { opacity:.8; }
+.lang-btn.active { opacity:1; font-weight:700; font-style:normal; }
+.lang-fixed{position:fixed;top:1rem;right:1rem;z-index:50}
+</style>
   <!-- Google Analytics -->
 </head>
 <body>
@@ -40,97 +52,96 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WHPK6CT9"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
+<div class="lang-switcher lang-fixed"><button class="lang-btn active" data-lang="es" title="Español">ES</button><button class="lang-btn" data-lang="en" title="English">EN</button></div>
 
-<h1>Politica de Privacidad</h1>
-<p class="updated">Ultima actualizacion: 8 de marzo de 2026</p>
+<h1 data-es="Política de Privacidad" data-en="Privacy Policy">Política de Privacidad</h1>
+<p class="updated" data-es="Última actualización: 8 de marzo de 2026" data-en="Last updated: March 8, 2026">Última actualización: 8 de marzo de 2026</p>
 
-<p>Esta politica de privacidad describe como <strong>KimunAI</strong> ("la App", "nosotros") recopila, usa y protege la informacion del usuario. Al utilizar KimunAI, aceptas las practicas descritas en esta politica.</p>
+<p data-es="Esta política de privacidad describe cómo &lt;strong&gt;KimunAI&lt;/strong&gt; (&quot;la App&quot;, &quot;nosotros&quot;) recopila, usa y protege la información del usuario. Al utilizar KimunAI, aceptas las prácticas descritas en esta política." data-en="This privacy policy describes how &lt;strong&gt;KimunAI&lt;/strong&gt; (&quot;the App&quot;, &quot;we&quot;) collects, uses and protects user information. By using KimunAI, you accept the practices described in this policy.">Esta política de privacidad describe cómo <strong>KimunAI</strong> ("la App", "nosotros") recopila, usa y protege la información del usuario. Al utilizar KimunAI, aceptas las prácticas descritas en esta política.</p>
 
-<h2>1. Datos almacenados localmente</h2>
-<p>KimunAI almacena todos tus datos de forma <strong>local en tu dispositivo</strong>. Esto incluye:</p>
+<h2 data-es="1. Datos almacenados localmente" data-en="1. Data stored locally">1. Datos almacenados localmente</h2>
+<p data-es="KimunAI almacena todos tus datos de forma &lt;strong&gt;local en tu dispositivo&lt;/strong&gt;. Esto incluye:" data-en="KimunAI stores all your data &lt;strong&gt;locally on your device&lt;/strong&gt;. This includes:">KimunAI almacena todos tus datos de forma <strong>local en tu dispositivo</strong>. Esto incluye:</p>
 <ul>
-    <li>El contenido de tus notas (titulo, texto, formato)</li>
-    <li>Configuraciones de la aplicacion (tema, tamano de fuente, carpetas)</li>
-    <li>Estado de la suscripcion Premium</li>
-    <li>Claves de API ingresadas por el usuario</li>
-    <li>Contadores de uso de funciones de IA</li>
+    <li data-es="El contenido de tus notas (título, texto, formato)" data-en="The content of your notes (title, text, formatting)">El contenido de tus notas (título, texto, formato)</li>
+    <li data-es="Configuraciónes de la aplicación (tema, tamaño de fuente, carpetas)" data-en="App settings (theme, font size, folders)">Configuraciónes de la aplicación (tema, tamaño de fuente, carpetas)</li>
+    <li data-es="Estado de la suscripción Premium" data-en="Premium subscription status">Estado de la suscripción Premium</li>
+    <li data-es="Claves de API ingresadas por el usuario" data-en="API keys entered by the user">Claves de API ingresadas por el usuario</li>
+    <li data-es="Contadores de uso de funciones de IA" data-en="Usage counters for AI features">Contadores de uso de funciones de IA</li>
 </ul>
-<p><strong>No mantenemos servidores propios</strong> y no almacenamos tus notas ni datos personales en la nube. Toda la informacion permanece en tu dispositivo y bajo tu control.</p>
+<p data-es="&lt;strong&gt;No mantenemos servidores propios&lt;/strong&gt; y no almacenamos tus notas ni datos personales en la nube. Toda la información permanece en tu dispositivo y bajo tu control." data-en="&lt;strong&gt;We do not run our own servers&lt;/strong&gt; and we do not store your notes or personal data in the cloud. All information stays on your device and under your control."><strong>No mantenemos servidores propios</strong> y no almacenamos tus notas ni datos personales en la nube. Toda la información permanece en tu dispositivo y bajo tu control.</p>
 
-<h2>2. Servicios de inteligencia artificial</h2>
-<p>KimunAI ofrece funciones de IA (resumir, corregir, expandir, traducir, etc.) que requieren el envio de texto a proveedores externos de IA. Los proveedores soportados son:</p>
+<h2 data-es="2. Servicios de inteligencia artificial" data-en="2. Artificial intelligence services">2. Servicios de inteligencia artificial</h2>
+<p data-es="KimunAI ofrece funciones de IA (resumir, corregir, expandir, traducir, etc.) que requieren el envío de texto a proveedores externos de IA. Los proveedores soportados son:" data-en="KimunAI offers AI features (summarize, proofread, expand, translate, etc.) that require sending text to external AI providers. The supported providers are:">KimunAI ofrece funciones de IA (resumir, corregir, expandir, traducir, etc.) que requieren el envío de texto a proveedores externos de IA. Los proveedores soportados son:</p>
 <ul>
-    <li><strong>Google Gemini</strong> (Google LLC) — <a href="https://ai.google.dev/terms" target="_blank">Terminos de servicio</a></li>
-    <li><strong>DeepSeek</strong> (DeepSeek AI) — <a href="https://platform.deepseek.com/terms" target="_blank">Terminos de servicio</a></li>
-    <li><strong>Claude</strong> (Anthropic PBC) — <a href="https://www.anthropic.com/policies" target="_blank">Politica de uso</a></li>
+    <li data-es="&lt;strong&gt;Google Gemini&lt;/strong&gt; (Google LLC) — &lt;a href=&quot;https://ai.google.dev/terms&quot; target=&quot;_blank&quot;&gt;Términos de servicio&lt;/a&gt;" data-en="&lt;strong&gt;Google Gemini&lt;/strong&gt; (Google LLC) — &lt;a href=&quot;https://ai.google.dev/terms&quot; target=&quot;_blank&quot;&gt;Terms of service&lt;/a&gt;"><strong>Google Gemini</strong> (Google LLC) — <a href="https://ai.google.dev/terms" target="_blank">Términos de servicio</a></li>
+    <li data-es="&lt;strong&gt;DeepSeek&lt;/strong&gt; (DeepSeek AI) — &lt;a href=&quot;https://platform.deepseek.com/terms&quot; target=&quot;_blank&quot;&gt;Términos de servicio&lt;/a&gt;" data-en="&lt;strong&gt;DeepSeek&lt;/strong&gt; (DeepSeek AI) — &lt;a href=&quot;https://platform.deepseek.com/terms&quot; target=&quot;_blank&quot;&gt;Terms of service&lt;/a&gt;"><strong>DeepSeek</strong> (DeepSeek AI) — <a href="https://platform.deepseek.com/terms" target="_blank">Términos de servicio</a></li>
+    <li data-es="&lt;strong&gt;Claude&lt;/strong&gt; (Anthropic PBC) — &lt;a href=&quot;https://www.anthropic.com/policies&quot; target=&quot;_blank&quot;&gt;Política de uso&lt;/a&gt;" data-en="&lt;strong&gt;Claude&lt;/strong&gt; (Anthropic PBC) — &lt;a href=&quot;https://www.anthropic.com/policies&quot; target=&quot;_blank&quot;&gt;Usage policy&lt;/a&gt;"><strong>Claude</strong> (Anthropic PBC) — <a href="https://www.anthropic.com/policies" target="_blank">Política de uso</a></li>
 </ul>
-<p>Cuando utilizas una funcion de IA:</p>
+<p data-es="Cuando utilizas una función de IA:" data-en="When you use an AI feature:">Cuando utilizas una función de IA:</p>
 <ul>
-    <li>El contenido de texto de tu nota se envia al proveedor de IA que hayas seleccionado en Configuracion.</li>
-    <li>La comunicacion se realiza mediante conexiones HTTPS cifradas.</li>
-    <li>La API key que proporcionas se usa exclusivamente para autenticar la solicitud y se almacena localmente en tu dispositivo.</li>
-    <li>No enviamos datos adicionales como tu nombre, correo electronico ni identificadores del dispositivo.</li>
-    <li>Cada proveedor tiene su propia politica de privacidad respecto al manejo de los datos que recibe. Te recomendamos revisarlas.</li>
+    <li data-es="El contenido de texto de tu nota se envia al proveedor de IA que hayas seleccionado en Configuración." data-en="The text content of your note is sent to the AI provider you selected in Settings.">El contenido de texto de tu nota se envia al proveedor de IA que hayas seleccionado en Configuración.</li>
+    <li data-es="La comúnicación se realiza mediante conexiones HTTPS cifradas." data-en="Communication takes place over encrypted HTTPS connections.">La comúnicación se realiza mediante conexiones HTTPS cifradas.</li>
+    <li data-es="La API key que proporcionas se usa exclusivamente para autenticar la solicitud y se almacena localmente en tu dispositivo." data-en="The API key you provide is used solely to authenticate the request and is stored locally on your device.">La API key que proporcionas se usa exclusivamente para autenticar la solicitud y se almacena localmente en tu dispositivo.</li>
+    <li data-es="No enviamos datos adicionales como tu nombre, correo electrónico ni identificadores del dispositivo." data-en="We do not send additional data such as your name, email address or device identifiers.">No enviamos datos adicionales como tu nombre, correo electrónico ni identificadores del dispositivo.</li>
+    <li data-es="Cada proveedor tiene su propia política de privacidad respecto al manejo de los datos que recibe. Te recomendamos revisarlas." data-en="Each provider has its own privacy policy regarding the handling of the data it receives. We recommend that you review them.">Cada proveedor tiene su propia política de privacidad respecto al manejo de los datos que recibe. Te recomendamos revisarlas.</li>
 </ul>
-<p><strong>Las funciones de IA son opcionales.</strong> Si no configuras una API key, ningun dato se envia a servicios externos.</p>
+<p data-es="&lt;strong&gt;Las funciones de IA son opcionales.&lt;/strong&gt; Si no configuras una API key, ningun dato se envia a servicios externos." data-en="&lt;strong&gt;AI features are optional.&lt;/strong&gt; If you do not set up an API key, no data is sent to external services."><strong>Las funciones de IA son opcionales.</strong> Si no configuras una API key, ningun dato se envia a servicios externos.</p>
 
-<h2>3. Publicidad (Google AdMob)</h2>
-<p>La version gratuita de KimunAI muestra anuncios proporcionados por <strong>Google AdMob</strong> (Google LLC). AdMob puede recopilar cierta informacion para personalizar anuncios, incluyendo:</p>
+<h2 data-es="3. Publicidad (Google AdMob)" data-en="3. Advertising (Google AdMob)">3. Publicidad (Google AdMob)</h2>
+<p data-es="La versión gratuita de KimunAI muestra anuncios proporcionados por &lt;strong&gt;Google AdMob&lt;/strong&gt; (Google LLC). AdMob puede recopilar cierta información para personalizar anuncios, incluyendo:" data-en="The free version of KimunAI shows ads provided by &lt;strong&gt;Google AdMob&lt;/strong&gt; (Google LLC). AdMob may collect certain information to personalize ads, including:">La versión gratuita de KimunAI muestra anuncios proporcionados por <strong>Google AdMob</strong> (Google LLC). AdMob puede recopilar cierta información para personalizar anuncios, incluyendo:</p>
 <ul>
-    <li>Identificadores publicitarios del dispositivo</li>
-    <li>Informacion general del dispositivo (modelo, sistema operativo)</li>
-    <li>Direccion IP (para localizacion aproximada)</li>
+    <li data-es="Identificadores publicitarios del dispositivo" data-en="Device advertising identifiers">Identificadores publicitarios del dispositivo</li>
+    <li data-es="Información general del dispositivo (modelo, sistema operativo)" data-en="General device information (model, operating system)">Información general del dispositivo (modelo, sistema operativo)</li>
+    <li data-es="Dirección IP (para localización aproximada)" data-en="IP address (for approximate location)">Dirección IP (para localización aproximada)</li>
 </ul>
-<p>Para mas informacion, consulta la <a href="https://policies.google.com/privacy" target="_blank">Politica de Privacidad de Google</a>.</p>
-<p>Los usuarios Premium no ven publicidad y AdMob no recopila datos en su caso.</p>
+<p data-es="Para más información, consulta la &lt;a href=&quot;https://policies.google.com/privacy&quot; target=&quot;_blank&quot;&gt;Política de Privacidad de Google&lt;/a&gt;." data-en="For more information, see &lt;a href=&quot;https://policies.google.com/privacy&quot; target=&quot;_blank&quot;&gt;Google&#x27;s Privacy Policy&lt;/a&gt;.">Para más información, consulta la <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidad de Google</a>.</p>
+<p data-es="Los usuarios Premium no ven publicidad y AdMob no recopila datos en su caso." data-en="Premium users do not see ads and AdMob does not collect data in their case.">Los usuarios Premium no ven publicidad y AdMob no recopila datos en su caso.</p>
 
-<h2>4. Compras dentro de la aplicacion</h2>
-<p>KimunAI ofrece una compra unica de "Premium" a traves de <strong>Google Play Billing</strong>. La transaccion es gestionada completamente por Google Play. No tenemos acceso a tu informacion de pago (tarjeta de credito, datos bancarios, etc.).</p>
+<h2 data-es="4. Compras dentro de la aplicación" data-en="4. In-app purchases">4. Compras dentro de la aplicación</h2>
+<p data-es="KimunAI ofrece una compra única de &quot;Premium&quot; a través de &lt;strong&gt;Google Play Billing&lt;/strong&gt;. La transacción es gestionada completamente por Google Play. No tenemos acceso a tu información de pago (tarjeta de credito, datos bancarios, etc.)." data-en="KimunAI offers a one-time &quot;Premium&quot; purchase through &lt;strong&gt;Google Play Billing&lt;/strong&gt;. The transaction is handled entirely by Google Play. We have no access to your payment information (credit card, bank details, etc.).">KimunAI ofrece una compra única de "Premium" a través de <strong>Google Play Billing</strong>. La transacción es gestionada completamente por Google Play. No tenemos acceso a tu información de pago (tarjeta de credito, datos bancarios, etc.).</p>
 
-<h2>5. Autenticacion biometrica</h2>
-<p>KimunAI permite bloquear notas individuales con autenticacion biometrica o PIN del dispositivo. Esta funcionalidad utiliza las APIs nativas del sistema operativo (<code>local_auth</code>). Los datos biometricos <strong>nunca salen de tu dispositivo</strong> y no son accesibles para la aplicacion.</p>
+<h2 data-es="5. Autenticación biométrica" data-en="5. Biometric authentication">5. Autenticación biométrica</h2>
+<p data-es="KimunAI permite bloquear notas individuales con autenticación biométrica o PIN del dispositivo. Esta funcionalidad utiliza las APIs nativas del sistema operativo (&lt;code&gt;local_auth&lt;/code&gt;). Los datos biométricos &lt;strong&gt;nunca salen de tu dispositivo&lt;/strong&gt; y no son accesibles para la aplicación." data-en="KimunAI lets you lock individual notes with biometric authentication or your device PIN. This feature uses the operating system&#x27;s native APIs (&lt;code&gt;local_auth&lt;/code&gt;). Biometric data &lt;strong&gt;never leaves your device&lt;/strong&gt; and is not accessible to the app.">KimunAI permite bloquear notas individuales con autenticación biométrica o PIN del dispositivo. Esta funcionalidad utiliza las APIs nativas del sistema operativo (<code>local_auth</code>). Los datos biométricos <strong>nunca salen de tu dispositivo</strong> y no son accesibles para la aplicación.</p>
 
-<h2>6. Datos que NO recopilamos</h2>
-<p>KimunAI <strong>no recopila</strong>:</p>
+<h2 data-es="6. Datos que NO recopilamos" data-en="6. Data we do NOT collect">6. Datos que NO recopilamos</h2>
+<p data-es="KimunAI &lt;strong&gt;no recopila&lt;/strong&gt;:" data-en="KimunAI &lt;strong&gt;does not collect&lt;/strong&gt;:">KimunAI <strong>no recopila</strong>:</p>
 <ul>
-    <li>Nombre, correo electronico ni informacion personal identificable</li>
-    <li>Ubicacion precisa del usuario</li>
-    <li>Contactos, fotos ni archivos del dispositivo</li>
-    <li>Historial de navegacion</li>
-    <li>Datos de uso anonimizados ni telemetria</li>
-</ul>
-
-<h2>7. Seguridad</h2>
-<p>Implementamos las siguientes medidas de seguridad:</p>
-<ul>
-    <li>Almacenamiento local cifrado mediante las APIs del sistema operativo</li>
-    <li>Comunicaciones con servicios de IA mediante HTTPS/TLS</li>
-    <li>Claves de API almacenadas en SharedPreferences del dispositivo</li>
-    <li>Autenticacion biometrica gestionada por el sistema operativo</li>
+    <li data-es="Nombre, correo electrónico ni información personal identificable" data-en="Name, email address or personally identifiable information">Nombre, correo electrónico ni información personal identificable</li>
+    <li data-es="Ubicación precisa del usuario" data-en="The user&#x27;s precise location">Ubicación precisa del usuario</li>
+    <li data-es="Contactos, fotos ni archivos del dispositivo" data-en="Contacts, photos or files on the device">Contactos, fotos ni archivos del dispositivo</li>
+    <li data-es="Historial de navegación" data-en="Browsing history">Historial de navegación</li>
+    <li data-es="Datos de uso anonimizados ni telemetría" data-en="Anonymized usage data or telemetry">Datos de uso anonimizados ni telemetría</li>
 </ul>
 
-<h2>8. Menores de edad</h2>
-<p>KimunAI no esta dirigida a menores de 13 anos. No recopilamos intencionalmente informacion de menores de edad. Si eres padre o tutor y crees que tu hijo ha proporcionado datos personales, contactanos para que podamos tomar las medidas necesarias.</p>
+<h2 data-es="7. Seguridad" data-en="7. Security">7. Seguridad</h2>
+<p data-es="Implementamos las siguientes medidas de seguridad:" data-en="We implement the following security measures:">Implementamos las siguientes medidas de seguridad:</p>
+<ul>
+    <li data-es="Almacenamiento local cifrado mediante las APIs del sistema operativo" data-en="Encrypted local storage through the operating system&#x27;s APIs">Almacenamiento local cifrado mediante las APIs del sistema operativo</li>
+    <li data-es="Comúnicaciones con servicios de IA mediante HTTPS/TLS" data-en="Communication with AI services over HTTPS/TLS">Comúnicaciones con servicios de IA mediante HTTPS/TLS</li>
+    <li data-es="Claves de API almacenadas en SharedPreferences del dispositivo" data-en="API keys stored in the device&#x27;s SharedPreferences">Claves de API almacenadas en SharedPreferences del dispositivo</li>
+    <li data-es="Autenticación biométrica gestionada por el sistema operativo" data-en="Biometric authentication handled by the operating system">Autenticación biométrica gestionada por el sistema operativo</li>
+</ul>
 
-<h2>9. Disponibilidad del servicio</h2>
+<h2 data-es="8. Menores de edad" data-en="8. Children">8. Menores de edad</h2>
+<p data-es="KimunAI no está dirigida a menores de 13 años. No recopilamos intencionalmente información de menores de edad. Si eres padre o tutor y crees que tu hijo ha proporcionado datos personales, contáctanos para que podamos tomar las medidas necesarias." data-en="KimunAI is not directed at children under 13. We do not knowingly collect information from minors. If you are a parent or guardian and believe your child has provided personal data, contact us so we can take the necessary steps.">KimunAI no está dirigida a menores de 13 años. No recopilamos intencionalmente información de menores de edad. Si eres padre o tutor y crees que tu hijo ha proporcionado datos personales, contáctanos para que podamos tomar las medidas necesarias.</p>
 
-<p>Las funciones de IA de KimunAI dependen de servicios de terceros (Google Gemini API e infraestructura de procesamiento en la nube). Calfuniarki no garantiza  disponibilidad ininterrumpida de estas funciones. Interrupciones temporales pueden ocurrir por causas ajenas a nuestro control. En estos casos, las funciones básicas de la app (notas, organización, exportación) permanecen siempre disponibles.</p>
+<h2 data-es="9. Disponibilidad del servicio" data-en="9. Service availability">9. Disponibilidad del servicio</h2>
+
+<p data-es="Las funciones de IA de KimunAI dependen de servicios de terceros (Google Gemini API e infraestructura de procesamiento en la nube). Calfuniarki no garantiza disponibilidad ininterrumpida de estas funciones. Interrupciones temporales pueden ocurrir por causas ajenas a nuestro control. En estos casos, las funciones básicas de la app (notas, organización, exportación) permanecen siempre disponibles." data-en="KimunAI&#x27;s AI features depend on third-party services (Google Gemini API and cloud processing infrastructure). Calfuniarki does not guarantee uninterrupted availability of these features. Temporary interruptions may occur for reasons beyond our control. In such cases, the app&#x27;s basic features (notes, organization, export) always remain available.">Las funciones de IA de KimunAI dependen de servicios de terceros (Google Gemini API e infraestructura de procesamiento en la nube). Calfuniarki no garantiza  disponibilidad ininterrumpida de estas funciones. Interrupciones temporales pueden ocurrir por causas ajenas a nuestro control. En estos casos, las funciones básicas de la app (notas, organización, exportación) permanecen siempre disponibles.</p>
     
-<h2>10. Cambios en esta politica</h2>
-<p>Podemos actualizar esta politica de privacidad periodicamente. Te notificaremos de cambios significativos a traves de una actualizacion de la aplicacion. La fecha de "ultima actualizacion" en la parte superior indica cuando se modifico por ultima vez.</p>
+<h2 data-es="10. Cambios en esta política" data-en="10. Changes to this policy">10. Cambios en esta política</h2>
+<p data-es="Podemos actualizar esta política de privacidad periódicamente. Te notificaremos de cambios significativos a través de una actualizacion de la aplicación. La fecha de &quot;última actualización&quot; en la parte superior indica cuándo se modificó por ultima vez." data-en="We may update this privacy policy from time to time. We will notify you of significant changes through an app update. The &quot;last updated&quot; date at the top indicates when it was last modified.">Podemos actualizar esta política de privacidad periódicamente. Te notificaremos de cambios significativos a través de una actualizacion de la aplicación. La fecha de "última actualización" en la parte superior indica cuándo se modificó por ultima vez.</p>
 
-<h2>11. Contacto</h2>
+<h2 data-es="11. Contacto" data-en="11. Contact">11. Contacto</h2>
 <div class="contact">
     <p><strong>KimunAI</strong></p>
-    <p>Desarrollador: Calfuniarki</p>
+    <p data-es="Desarrollador: Calfuniarki" data-en="Developer: Calfuniarki">Desarrollador: Calfuniarki</p>
     <p>Email: <a href="mailto:pewma@calfuniarki.com">pewma@calfuniarki.com</a></p>
 </div>
 <footer>
-    © 2026 Calfuniarki · KimunAI · <a href="index.html">Volver al inicio</a>
+    © 2026 Calfuniarki · KimunAI · <a href="index.html" data-es="Volver al inicio" data-en="Back to home">Volver al inicio</a>
 </footer>
 
-</body>
-</html>
-
+  <script src="i18n.js"></script>
 </body>
 </html>

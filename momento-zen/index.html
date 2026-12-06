@@ -10,7 +10,7 @@
   <!-- End Google Tag Manager -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Momento Zen — Tu pausa diaria de mindfulness</title>
+  <title data-es="Momento Zen — Tu pausa diaria de mindfulness" data-en="Momento Zen — Your daily mindfulness pause">Momento Zen — Tu pausa diaria de mindfulness</title>
   <meta name="description" content="Una pausa diaria de mindfulness para transformar tu bienestar. Sesiones de 1 a 10 minutos, sonidos ambientales, guía de respiración. Gratis en Google Play.">
   <meta property="og:title" content="Momento Zen — Tu pausa diaria de mindfulness">
   <meta property="og:description" content="Una pausa diaria de mindfulness para transformar tu bienestar.">
@@ -749,7 +749,18 @@
       .nav-links { display: none; }
       footer { flex-direction: column; text-align: center; padding: 2rem 1.5rem; }
     }
-  </style>
+  
+/* === Selector de idioma ES/EN === */
+.lang-switcher { display:flex; align-items:center; gap:.35rem; margin-left:.5rem; list-style:none; }
+.lang-btn {
+  background:none; border:none; cursor:pointer;
+  font-size:.8rem; font-family:inherit; font-weight:400; font-style:italic;
+  padding:.2rem .4rem; border-radius:6px; color:inherit; opacity:.5;
+  transition:opacity .25s; line-height:1; letter-spacing:.05em;
+}
+.lang-btn:hover { opacity:.8; }
+.lang-btn.active { opacity:1; font-weight:700; font-style:normal; }
+</style>
   <!-- Google Analytics -->
 </head>
 <body>
@@ -765,35 +776,36 @@
       <span class="nav-logo-text">Momento Zen</span>
     </a>
     <ul class="nav-links">
-      <li><a href="#features">Características</a></li>
+      <li data-es="&lt;a href=&quot;#features&quot;&gt;Características&lt;/a&gt;" data-en="&lt;a href=&quot;#features&quot;&gt;Features&lt;/a&gt;"><a href="#features">Características</a></li>
       <li><a href="#premium">Premium</a></li>
-      <li><a href="#gallery">Galería</a></li>
-      <li><a href="https://play.google.com/store/apps/details?id=com.nacer.momento_zen" class="nav-cta">Descargar</a></li>
+      <li data-es="&lt;a href=&quot;#gallery&quot;&gt;Galería&lt;/a&gt;" data-en="&lt;a href=&quot;#gallery&quot;&gt;Gallery&lt;/a&gt;"><a href="#gallery">Galería</a></li>
+      <li data-es="&lt;a href=&quot;https://play.google.com/store/apps/details?id=com.nacer.momento_zen&quot; class=&quot;nav-cta&quot;&gt;Descargar&lt;/a&gt;" data-en="&lt;a href=&quot;https://play.google.com/store/apps/details?id=com.nacer.momento_zen&quot; class=&quot;nav-cta&quot;&gt;Download&lt;/a&gt;"><a href="https://play.google.com/store/apps/details?id=com.nacer.momento_zen" class="nav-cta">Descargar</a></li>
+      <li><div class="lang-switcher"><button class="lang-btn active" data-lang="es" title="Español">ES</button><button class="lang-btn" data-lang="en" title="English">EN</button></div></li>
     </ul>
   </nav>
 
   <!-- HERO -->
   <section class="hero">
     <div class="hero-content">
-      <div class="hero-badge">🌿 Disponible en Google Play</div>
-      <h1 class="hero-title">
+      <div class="hero-badge" data-es="🌿 Disponible en Google Play" data-en="🌿 Available on Google Play">🌿 Disponible en Google Play</div>
+      <h1 class="hero-title" data-es="Tu pausa diaria&lt;br&gt;de &lt;em&gt;mindfulness&lt;/em&gt;" data-en="Your daily&lt;br&gt;&lt;em&gt;mindfulness&lt;/em&gt; pause">
         Tu pausa diaria<br>de <em>mindfulness</em>
       </h1>
-      <p class="hero-sub">
+      <p class="hero-sub" data-es="Respirá, soltá, reconectate. Momento Zen es tu espacio personal de calma — desde 1 minuto hasta el tiempo que necesitás, con sonidos y paisajes que aquietan la mente." data-en="Breathe, let go, reconnect. Momento Zen is your personal space of calm — from 1 minute to as long as you need, with sounds and landscapes that quiet the mind.">
         Respirá, soltá, reconectate. Momento Zen es tu espacio personal de calma — desde 1 minuto hasta el tiempo que necesitás, con sonidos y paisajes que aquietan la mente.
       </p>
       <div class="hero-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.nacer.momento_zen" class="btn-primary">
+        <a href="https://play.google.com/store/apps/details?id=com.nacer.momento_zen" class="btn-primary" data-es="▶ Descargar gratis" data-en="▶ Download free">
           ▶ Descargar gratis
         </a>
-        <a href="#features" class="btn-secondary">Ver características →</a>
+        <a href="#features" class="btn-secondary" data-es="Ver características →" data-en="See features →">Ver características →</a>
       </div>
       <div class="hero-stats">
-        <div class="stat">
+        <div class="stat" data-es="&lt;span class=&quot;stat-num&quot;&gt;1→∞&lt;/span&gt; &lt;span class=&quot;stat-label&quot;&gt;Minutos de sesión&lt;/span&gt;" data-en="&lt;span class=&quot;stat-num&quot;&gt;1→∞&lt;/span&gt; &lt;span class=&quot;stat-label&quot;&gt;Session minutes&lt;/span&gt;">
           <span class="stat-num">1→∞</span>
           <span class="stat-label">Minutos de sesión</span>
         </div>
-        <div class="stat">
+        <div class="stat" data-es="&lt;span class=&quot;stat-num&quot;&gt;11&lt;/span&gt; &lt;span class=&quot;stat-label&quot;&gt;Sonidos ambientales&lt;/span&gt;" data-en="&lt;span class=&quot;stat-num&quot;&gt;11&lt;/span&gt; &lt;span class=&quot;stat-label&quot;&gt;Ambient sounds&lt;/span&gt;">
           <span class="stat-num">11</span>
           <span class="stat-label">Sonidos ambientales</span>
         </div>
@@ -809,18 +821,18 @@
         <div class="phone-screen">
           <div class="phone-timer">
             <div class="phone-timer-num">00:43</div>
-            <div class="phone-timer-label">Tiempo restante</div>
+            <div class="phone-timer-label" data-es="Tiempo restante" data-en="Time remaining">Tiempo restante</div>
           </div>
           <div class="phone-breath">
             <span class="phone-breath-icon">🧘</span>
           </div>
-          <div class="phone-label">EXHALA...</div>
-          <div class="phone-sublabel">Dejá ir toda la tensión</div>
+          <div class="phone-label" data-es="EXHALA..." data-en="EXHALE...">EXHALA...</div>
+          <div class="phone-sublabel" data-es="Dejá ir toda la tensión" data-en="Let go of all the tension">Dejá ir toda la tensión</div>
           <div class="phone-audio">
             <div class="phone-audio-icon">💧</div>
             <div class="phone-audio-text">
-              <div class="phone-audio-name">Lluvia suave</div>
-              <div class="phone-audio-sub">Reproduciendo</div>
+              <div class="phone-audio-name" data-es="Lluvia suave" data-en="Soft rain">Lluvia suave</div>
+              <div class="phone-audio-sub" data-es="Reproduciendo" data-en="Now playing">Reproduciendo</div>
             </div>
             <div style="color:rgba(255,255,255,0.4);font-size:0.7rem;">▶▶</div>
           </div>
@@ -831,40 +843,40 @@
 
   <!-- FEATURES -->
   <section class="section" id="features">
-    <div class="section-label">Características</div>
-    <h2 class="section-title">Diseñado para la calma real</h2>
-    <p class="section-desc">Sin complicaciones, sin ruido. Todo lo que necesitás para crear un hábito de bienestar genuino.</p>
+    <div class="section-label" data-es="Características" data-en="Features">Características</div>
+    <h2 class="section-title" data-es="Diseñado para la calma real" data-en="Designed for real calm">Diseñado para la calma real</h2>
+    <p class="section-desc" data-es="Sin complicaciones, sin ruido. Todo lo que necesitás para crear un hábito de bienestar genuino." data-en="No complications, no noise. Everything you need to build a genuine wellbeing habit.">Sin complicaciones, sin ruido. Todo lo que necesitás para crear un hábito de bienestar genuino.</p>
 
     <div class="features-grid">
       <div class="feature-card">
         <div class="feature-icon">⏱️</div>
-        <div class="feature-title">Sesiones flexibles</div>
-        <div class="feature-desc">1, 3, 5, 10 minutos o sin límite. Vos elegís cuánto tiempo dedicarle a tu bienestar cada día.</div>
+        <div class="feature-title" data-es="Sesiones flexibles" data-en="Flexible sessions">Sesiones flexibles</div>
+        <div class="feature-desc" data-es="1, 3, 5, 10 minutos o sin límite. Vos elegís cuánto tiempo dedicarle a tu bienestar cada día." data-en="1, 3, 5, 10 minutes or unlimited. You choose how much time to give your wellbeing each day.">1, 3, 5, 10 minutos o sin límite. Vos elegís cuánto tiempo dedicarle a tu bienestar cada día.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🌬️</div>
-        <div class="feature-title">Guía de respiración</div>
-        <div class="feature-desc">Animación visual suave que te guía para inhalar, retener y exhalar. Tu sistema nervioso te lo agradece.</div>
+        <div class="feature-title" data-es="Guía de respiración" data-en="Breathing guide">Guía de respiración</div>
+        <div class="feature-desc" data-es="Animación visual suave que te guía para inhalar, retener y exhalar. Tu sistema nervioso te lo agradece." data-en="A gentle visual animation that guides you to inhale, hold and exhale. Your nervous system will thank you.">Animación visual suave que te guía para inhalar, retener y exhalar. Tu sistema nervioso te lo agradece.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🎵</div>
-        <div class="feature-title">Sonidos ambientales</div>
-        <div class="feature-desc">Lluvia, bosque, arroyo, olas, pájaros, chimenea, cuenco tibetano, canto Om y más.</div>
+        <div class="feature-title" data-es="Sonidos ambientales" data-en="Ambient sounds">Sonidos ambientales</div>
+        <div class="feature-desc" data-es="Lluvia, bosque, arroyo, olas, pájaros, chimenea, cuenco tibetano, canto Om y más." data-en="Rain, forest, creek, waves, birds, fireplace, Tibetan bowl, Om chant and more.">Lluvia, bosque, arroyo, olas, pájaros, chimenea, cuenco tibetano, canto Om y más.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🏔️</div>
-        <div class="feature-title">Paisajes inmersivos</div>
-        <div class="feature-desc">Galería de imágenes relajantes de la naturaleza que acompañan tu sesión y cambian suavemente.</div>
+        <div class="feature-title" data-es="Paisajes inmersivos" data-en="Immersive landscapes">Paisajes inmersivos</div>
+        <div class="feature-desc" data-es="Galería de imágenes relajantes de la naturaleza que acompañan tu sesión y cambian suavemente." data-en="A gallery of relaxing nature images that accompany your session and change gently.">Galería de imágenes relajantes de la naturaleza que acompañan tu sesión y cambian suavemente.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🔔</div>
-        <div class="feature-title">Recordatorio diario</div>
-        <div class="feature-desc">Programá tu momento a la hora que elijas. La app te recuerda amablemente cuándo es tu pausa.</div>
+        <div class="feature-title" data-es="Recordatorio diario" data-en="Daily reminder">Recordatorio diario</div>
+        <div class="feature-desc" data-es="Programá tu momento a la hora que elijas. La app te recuerda amablemente cuándo es tu pausa." data-en="Schedule your moment at whatever time you like. The app gently reminds you when it&#x27;s time for your pause.">Programá tu momento a la hora que elijas. La app te recuerda amablemente cuándo es tu pausa.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🔥</div>
-        <div class="feature-title">Sistema de racha</div>
-        <div class="feature-desc">Seguí tu progreso día a día. Ver tu racha crecer es motivación para no saltear ni un día.</div>
+        <div class="feature-title" data-es="Sistema de racha" data-en="Streak system">Sistema de racha</div>
+        <div class="feature-desc" data-es="Seguí tu progreso día a día. Ver tu racha crecer es motivación para no saltear ni un día." data-en="Track your progress day by day. Watching your streak grow is motivation not to skip a single day.">Seguí tu progreso día a día. Ver tu racha crecer es motivación para no saltear ni un día.</div>
       </div>
     </div>
   </section>
@@ -874,42 +886,42 @@
     <div class="premium-inner">
       <div>
         <div class="premium-label">✦ Premium</div>
-        <h2 class="premium-title">La experiencia<br>completa</h2>
-        <p class="premium-desc">
+        <h2 class="premium-title" data-es="La experiencia&lt;br&gt;completa" data-en="The complete&lt;br&gt;experience">La experiencia<br>completa</h2>
+        <p class="premium-desc" data-es="Desbloqueá todo el potencial de Momento Zen. Sin anuncios, sin límites." data-en="Unlock the full potential of Momento Zen. No ads, no limits.">
           Desbloqueá todo el potencial de Momento Zen. Sin anuncios, sin límites.
         </p>
         <ul class="premium-features">
-          <li><span class="check">✓</span> Todas las duraciones + sin límite de tiempo</li>
-          <li><span class="check">✓</span> 11 sonidos ambientales completos</li>
-          <li><span class="check">✓</span> Cuenco tibetano, Canto Om, Cristal</li>
-          <li><span class="check">✓</span> Patrones de respiración avanzados</li>
-          <li><span class="check">✓</span> Estadísticas completas</li>
-          <li><span class="check">✓</span> Sin anuncios</li>
-          <li><span class="check">✓</span> Imágenes zen descargables</li>
+          <li data-es="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Todas las duraciones + sin límite de tiempo" data-en="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; All durations + unlimited time"><span class="check">✓</span> Todas las duraciones + sin límite de tiempo</li>
+          <li data-es="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; 11 sonidos ambientales completos" data-en="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; All 11 ambient sounds"><span class="check">✓</span> 11 sonidos ambientales completos</li>
+          <li data-es="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Cuenco tibetano, Canto Om, Cristal" data-en="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Tibetan bowl, Om chant, Crystal"><span class="check">✓</span> Cuenco tibetano, Canto Om, Cristal</li>
+          <li data-es="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Patrones de respiración avanzados" data-en="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Advanced breathing patterns"><span class="check">✓</span> Patrones de respiración avanzados</li>
+          <li data-es="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Estadísticas completas" data-en="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Full statistics"><span class="check">✓</span> Estadísticas completas</li>
+          <li data-es="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Sin anuncios" data-en="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; No ads"><span class="check">✓</span> Sin anuncios</li>
+          <li data-es="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Imágenes zen descargables" data-en="&lt;span class=&quot;check&quot;&gt;✓&lt;/span&gt; Downloadable zen images"><span class="check">✓</span> Imágenes zen descargables</li>
         </ul>
       </div>
       <div class="plans">
         <div class="plan-card">
           <div>
-            <div class="plan-name">Mensual</div>
-            <div class="plan-sub">Facturación mensual</div>
+            <div class="plan-name" data-es="Mensual" data-en="Monthly">Mensual</div>
+            <div class="plan-sub" data-es="Facturación mensual" data-en="Billed monthly">Facturación mensual</div>
           </div>
-          <div class="plan-price">$1.99</div>
+          <div class="plan-price">US$2.99</div>
         </div>
         <div class="plan-card featured">
-          <div class="plan-badge">Mejor valor</div>
+          <div class="plan-badge" data-es="Mejor valor" data-en="Best value">Mejor valor</div>
           <div>
-            <div class="plan-name">Anual</div>
-            <div class="plan-sub">Ahorrás ~40% vs mensual</div>
+            <div class="plan-name" data-es="Anual" data-en="Yearly">Anual</div>
+            <div class="plan-sub" data-es="Ahorrás ~44% vs mensual" data-en="Save ~44% vs monthly">Ahorrás ~44% vs mensual</div>
           </div>
-          <div class="plan-price">$14.99</div>
+          <div class="plan-price">US$19.99</div>
         </div>
         <div class="plan-card">
           <div>
-            <div class="plan-name">De por vida</div>
-            <div class="plan-sub">Pago único, para siempre</div>
+            <div class="plan-name" data-es="De por vida" data-en="Lifetime">De por vida</div>
+            <div class="plan-sub" data-es="Pago único, para siempre" data-en="One-time payment, forever">Pago único, para siempre</div>
           </div>
-          <div class="plan-price">$29.99</div>
+          <div class="plan-price">US$39.99</div>
         </div>
       </div>
     </div>
@@ -917,9 +929,9 @@
 
   <!-- GALLERY -->
   <section class="gallery-section" id="gallery">
-    <div class="section-label">Galería</div>
-    <h2 class="section-title">Así se vive la experiencia</h2>
-    <p class="section-desc">Minimalista, inmersiva y sin distracciones. Cada pantalla fue diseñada para llevarte al presente.</p>
+    <div class="section-label" data-es="Galería" data-en="Gallery">Galería</div>
+    <h2 class="section-title" data-es="Así se vive la experiencia" data-en="This is what the experience feels like">Así se vive la experiencia</h2>
+    <p class="section-desc" data-es="Minimalista, inmersiva y sin distracciones. Cada pantalla fue diseñada para llevarte al presente." data-en="Minimalist, immersive and distraction-free. Every screen was designed to bring you into the present.">Minimalista, inmersiva y sin distracciones. Cada pantalla fue diseñada para llevarte al presente.</p>
     <div class="gallery-grid">
       <div class="gallery-item">
         <img src="img/onboarding1.png" alt="Onboarding — Bienvenida a Momento Zen" loading="lazy">
@@ -935,19 +947,19 @@
 
   <!-- CTA -->
   <section class="cta-section">
-    <h2 class="cta-title">Comenzá tu práctica<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--green-mid)">hoy</em></h2>
-    <p class="cta-desc">
+    <h2 class="cta-title" data-es="Comenzá tu práctica&lt;br&gt;&lt;em style=&quot;font-family:&#x27;Cormorant Garamond&#x27;,serif;font-style:italic;color:var(--green-mid)&quot;&gt;hoy&lt;/em&gt;" data-en="Start your practice&lt;br&gt;&lt;em style=&quot;font-family:&#x27;Cormorant Garamond&#x27;,serif;font-style:italic;color:var(--green-mid)&quot;&gt;today&lt;/em&gt;">Comenzá tu práctica<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--green-mid)">hoy</em></h2>
+    <p class="cta-desc" data-es="Un regalo para tu bienestar desde la Patagonia Argentina. Descargá gratis y descubrí el poder de una pausa diaria." data-en="A gift for your wellbeing from Patagonia, Argentina. Download for free and discover the power of a daily pause.">
       Un regalo para tu bienestar desde la Patagonia Argentina. Descargá gratis y descubrí el poder de una pausa diaria.
     </p>
     <a href="https://play.google.com/store/apps/details?id=com.nacer.momento_zen" class="play-badge">
       <span style="font-size:1.8rem">▶</span>
       <div class="play-badge-text">
-        <div class="play-badge-small">DISPONIBLE EN</div>
+        <div class="play-badge-small" data-es="DISPONIBLE EN" data-en="GET IT ON">DISPONIBLE EN</div>
         <div class="play-badge-large">Google Play</div>
       </div>
     </a>
-    <p style="margin-top:1.5rem;font-size:0.78rem;color:var(--text-light);">
-      Android · Gratis · Versión 1.1.6
+    <p style="margin-top:1.5rem;font-size:0.78rem;color:var(--text-light);" data-es="Android · Gratis · Versión 1.1.8" data-en="Android · Free · Version 1.1.8">
+      Android · Gratis · Versión 1.1.8
     </p>
   </section>
 
@@ -955,18 +967,19 @@
   <footer>
     <div>
       <div class="footer-logo">Momento Zen</div>
-      <div style="font-size:0.75rem;margin-top:0.3rem;">Desarrollado por Calfuniarki · Patagonia, Argentina</div>
+      <div style="font-size:0.75rem;margin-top:0.3rem;" data-es="Desarrollado por Calfuniarki · Patagonia, Argentina" data-en="Developed by Calfuniarki · Patagonia, Argentina">Desarrollado por Calfuniarki · Patagonia, Argentina</div>
     </div>
     <ul class="footer-links">
-      <li><a href="#features">Características</a></li>
+      <li data-es="&lt;a href=&quot;#features&quot;&gt;Características&lt;/a&gt;" data-en="&lt;a href=&quot;#features&quot;&gt;Features&lt;/a&gt;"><a href="#features">Características</a></li>
       <li><a href="#premium">Premium</a></li>
-      <li><a href="privacidad.html">Privacidad</a></li>
-      <li><a href="mailto:hola@calfuniarki.com">Contacto</a></li>
+      <li data-es="&lt;a href=&quot;privacidad.html&quot;&gt;Privacidad&lt;/a&gt;" data-en="&lt;a href=&quot;privacidad.html&quot;&gt;Privacy&lt;/a&gt;"><a href="privacidad.html">Privacidad</a></li>
+      <li data-es="&lt;a href=&quot;mailto:pewma@calfuniarki.com&quot;&gt;Contacto&lt;/a&gt;" data-en="&lt;a href=&quot;mailto:pewma@calfuniarki.com&quot;&gt;Contact&lt;/a&gt;"><a href="mailto:pewma@calfuniarki.com">Contacto</a></li>
       <li><a href="https://www.instagram.com/calfuniarki/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://calfuniarki.com">Calfuniarki</a></li>
     </ul>
-    <div class="footer-copy">© 2026 Calfuniarki. Todos los derechos reservados.</div>
+    <div class="footer-copy" data-es="© 2026 Calfuniarki. Todos los derechos reservados." data-en="© 2026 Calfuniarki. All rights reserved.">© 2026 Calfuniarki. Todos los derechos reservados.</div>
   </footer>
 
+  <script src="../i18n.js"></script>
 </body>
 </html>

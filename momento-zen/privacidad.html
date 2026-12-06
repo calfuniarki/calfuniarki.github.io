@@ -10,7 +10,7 @@
   <!-- End Google Tag Manager -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidad — Momento Zen</title>
+  <title data-es="Política de Privacidad — Momento Zen" data-en="Privacy Policy — Momento Zen">Política de Privacidad — Momento Zen</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
@@ -140,7 +140,18 @@
       color: var(--text-light);
       border-top: 1px solid rgba(46,125,50,0.1);
     }
-  </style>
+  
+/* === Selector de idioma ES/EN === */
+.lang-switcher { display:flex; align-items:center; gap:.35rem; margin-left:.5rem; list-style:none; }
+.lang-btn {
+  background:none; border:none; cursor:pointer;
+  font-size:.8rem; font-family:inherit; font-weight:400; font-style:italic;
+  padding:.2rem .4rem; border-radius:6px; color:inherit; opacity:.5;
+  transition:opacity .25s; line-height:1; letter-spacing:.05em;
+}
+.lang-btn:hover { opacity:.8; }
+.lang-btn.active { opacity:1; font-weight:700; font-style:normal; }
+</style>
   <!-- Google Analytics -->
 </head>
 <body>
@@ -151,66 +162,67 @@
 
   <nav>
     <a href="index.html" class="nav-logo">🌿 Momento Zen</a>
-    <a href="index.html" class="back-link">← Volver</a>
+    <a href="index.html" class="back-link" data-es="← Volver" data-en="← Back">← Volver</a>
+    <div class="lang-switcher"><button class="lang-btn active" data-lang="es" title="Español">ES</button><button class="lang-btn" data-lang="en" title="English">EN</button></div>
   </nav>
 
   <div class="container">
     <div class="page-label">Legal</div>
-    <h1>Política de Privacidad</h1>
-    <div class="update-date">Última actualización: agosto de 2026</div>
+    <h1 data-es="Política de Privacidad" data-en="Privacy Policy">Política de Privacidad</h1>
+    <div class="update-date" data-es="Última actualización: agosto de 2026" data-en="Last updated: August 2026">Última actualización: agosto de 2026</div>
 
-    <div class="intro-box">
+    <div class="intro-box" data-es="En Momento Zen creemos que tu momento de paz debe ser completamente tuyo. Esta política explica de forma clara y transparente cómo tratamos tu información." data-en="At Momento Zen we believe your moment of peace should be entirely yours. This policy explains clearly and transparently how we handle your information.">
       En Momento Zen creemos que tu momento de paz debe ser completamente tuyo. Esta política explica de forma clara y transparente cómo tratamos tu información.
     </div>
 
-    <h2>Resumen ejecutivo</h2>
-    <div class="highlight">
+    <h2 data-es="Resumen ejecutivo" data-en="Summary">Resumen ejecutivo</h2>
+    <div class="highlight" data-es="Momento Zen &lt;strong&gt;no recopila datos personales identificables&lt;/strong&gt;. La app funciona íntegramente en tu dispositivo. El único dato que se comparte con terceros es el Identificador de Publicidad (Advertising ID), gestionado por Google AdMob para mostrar anuncios en la versión gratuita." data-en="Momento Zen &lt;strong&gt;does not collect personally identifiable data&lt;/strong&gt;. The app runs entirely on your device. The only data shared with third parties is the Advertising ID, managed by Google AdMob to show ads in the free version.">
       Momento Zen <strong>no recopila datos personales identificables</strong>. La app funciona íntegramente en tu dispositivo. El único dato que se comparte con terceros es el Identificador de Publicidad (Advertising ID), gestionado por Google AdMob para mostrar anuncios en la versión gratuita.
     </div>
 
-    <h2>1. Información que NO recopilamos</h2>
-    <p>Momento Zen no recopila ningún tipo de dato personal. Específicamente:</p>
+    <h2 data-es="1. Información que NO recopilamos" data-en="1. Information we do NOT collect">1. Información que NO recopilamos</h2>
+    <p data-es="Momento Zen no recopila ningún tipo de dato personal. Específicamente:" data-en="Momento Zen does not collect any kind of personal data. Specifically:">Momento Zen no recopila ningún tipo de dato personal. Específicamente:</p>
     <ul>
-      <li>No recopilamos tu nombre, email ni información de contacto</li>
-      <li>No accedemos a tu ubicación</li>
-      <li>No accedemos a tu cámara, micrófono ni contactos</li>
-      <li>No recopilamos datos de uso ni analíticas de comportamiento</li>
-      <li>No creamos perfiles de usuario</li>
-      <li>No usamos cookies ni tecnologías de rastreo propias</li>
+      <li data-es="No recopilamos tu nombre, email ni información de contacto" data-en="We do not collect your name, email or contact information">No recopilamos tu nombre, email ni información de contacto</li>
+      <li data-es="No accedemos a tu ubicación" data-en="We do not access your location">No accedemos a tu ubicación</li>
+      <li data-es="No accedemos a tu cámara, micrófono ni contactos" data-en="We do not access your camera, microphone or contacts">No accedemos a tu cámara, micrófono ni contactos</li>
+      <li data-es="No recopilamos datos de uso ni analíticas de comportamiento" data-en="We do not collect usage data or behavioural analytics">No recopilamos datos de uso ni analíticas de comportamiento</li>
+      <li data-es="No creamos perfiles de usuario" data-en="We do not create user profiles">No creamos perfiles de usuario</li>
+      <li data-es="No usamos cookies ni tecnologías de rastreo propias" data-en="We do not use cookies or tracking technologies of our own">No usamos cookies ni tecnologías de rastreo propias</li>
     </ul>
 
-    <h2>2. Datos almacenados localmente</h2>
-    <p>La app guarda preferencias en tu dispositivo para funcionar correctamente. Estos datos <strong>nunca salen de tu teléfono</strong>:</p>
+    <h2 data-es="2. Datos almacenados localmente" data-en="2. Data stored locally">2. Datos almacenados localmente</h2>
+    <p data-es="La app guarda preferencias en tu dispositivo para funcionar correctamente. Estos datos &lt;strong&gt;nunca salen de tu teléfono&lt;/strong&gt;:" data-en="The app stores preferences on your device so it can work properly. This data &lt;strong&gt;never leaves your phone&lt;/strong&gt;:">La app guarda preferencias en tu dispositivo para funcionar correctamente. Estos datos <strong>nunca salen de tu teléfono</strong>:</p>
     <ul>
-      <li>Hora de tu recordatorio diario</li>
-      <li>Preferencia de tema (claro/oscuro)</li>
-      <li>Tu racha de sesiones completadas</li>
-      <li>Configuración de duración y sonido preferido</li>
-      <li>Estado de suscripción premium</li>
+      <li data-es="Hora de tu recordatorio diario" data-en="The time of your daily reminder">Hora de tu recordatorio diario</li>
+      <li data-es="Preferencia de tema (claro/oscuro)" data-en="Theme preference (light/dark)">Preferencia de tema (claro/oscuro)</li>
+      <li data-es="Tu racha de sesiones completadas" data-en="Your streak of completed sessions">Tu racha de sesiones completadas</li>
+      <li data-es="Configuración de duración y sonido preferido" data-en="Preferred duration and sound settings">Configuración de duración y sonido preferido</li>
+      <li data-es="Estado de suscripción premium" data-en="Premium subscription status">Estado de suscripción premium</li>
     </ul>
-    <p>Podés borrar estos datos en cualquier momento desinstalando la app.</p>
+    <p data-es="Podés borrar estos datos en cualquier momento desinstalando la app." data-en="You can delete this data at any time by uninstalling the app.">Podés borrar estos datos en cualquier momento desinstalando la app.</p>
 
-    <h2>3. Anuncios (versión gratuita)</h2>
-    <p>La versión gratuita de Momento Zen muestra anuncios a través de <strong>Google AdMob</strong>. Para esto, el SDK de AdMob recopila el Identificador de Publicidad (Advertising ID) de tu dispositivo y lo comparte con Google con fines de publicidad. Podés gestionar o restablecer este identificador desde la configuración de privacidad de tu Android, y si estás en la Unión Europea o el Reino Unido podés elegir no personalizar los anuncios desde el mensaje de consentimiento que la app te muestra al abrir por primera vez. Podés consultar la política de privacidad de Google en <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
-    <p>Los usuarios con suscripción Premium no ven anuncios y esta recopilación no aplica.</p>
+    <h2 data-es="3. Anuncios (versión gratuita)" data-en="3. Ads (free version)">3. Anuncios (versión gratuita)</h2>
+    <p data-es="La versión gratuita de Momento Zen muestra anuncios a través de &lt;strong&gt;Google AdMob&lt;/strong&gt;. Para esto, el SDK de AdMob recopila el Identificador de Publicidad (Advertising ID) de tu dispositivo y lo comparte con Google con fines de publicidad. Podés gestionar o restablecer este identificador desde la configuración de privacidad de tu Android, y si estás en la Unión Europea o el Reino Unido podés elegir no personalizar los anuncios desde el mensaje de consentimiento que la app te muestra al abrir por primera vez. Podés consultar la política de privacidad de Google en &lt;a href=&quot;https://policies.google.com/privacy&quot; target=&quot;_blank&quot;&gt;policies.google.com/privacy&lt;/a&gt;." data-en="The free version of Momento Zen shows ads through &lt;strong&gt;Google AdMob&lt;/strong&gt;. To do so, the AdMob SDK collects your device&#x27;s Advertising ID and shares it with Google for advertising purposes. You can manage or reset this identifier in your Android privacy settings, and if you are in the European Union or the United Kingdom you can choose non-personalized ads from the consent message the app shows when you first open it. You can read Google&#x27;s privacy policy at &lt;a href=&quot;https://policies.google.com/privacy&quot; target=&quot;_blank&quot;&gt;policies.google.com/privacy&lt;/a&gt;.">La versión gratuita de Momento Zen muestra anuncios a través de <strong>Google AdMob</strong>. Para esto, el SDK de AdMob recopila el Identificador de Publicidad (Advertising ID) de tu dispositivo y lo comparte con Google con fines de publicidad. Podés gestionar o restablecer este identificador desde la configuración de privacidad de tu Android, y si estás en la Unión Europea o el Reino Unido podés elegir no personalizar los anuncios desde el mensaje de consentimiento que la app te muestra al abrir por primera vez. Podés consultar la política de privacidad de Google en <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+    <p data-es="Los usuarios con suscripción Premium no ven anuncios y esta recopilación no aplica." data-en="Premium subscribers do not see ads and this collection does not apply.">Los usuarios con suscripción Premium no ven anuncios y esta recopilación no aplica.</p>
 
-    <h2>4. Compras dentro de la app</h2>
-    <p>Las suscripciones Premium se procesan a través de <strong>Google Play Billing</strong>. Momento Zen no accede ni almacena información de pago. Toda la transacción es manejada directamente por Google según sus políticas de seguridad.</p>
+    <h2 data-es="4. Compras dentro de la app" data-en="4. In-app purchases">4. Compras dentro de la app</h2>
+    <p data-es="Las suscripciones Premium se procesan a través de &lt;strong&gt;Google Play Billing&lt;/strong&gt;. Momento Zen no accede ni almacena información de pago. Toda la transacción es manejada directamente por Google según sus políticas de seguridad." data-en="Premium subscriptions are processed through &lt;strong&gt;Google Play Billing&lt;/strong&gt;. Momento Zen does not access or store payment information. The entire transaction is handled directly by Google under its security policies.">Las suscripciones Premium se procesan a través de <strong>Google Play Billing</strong>. Momento Zen no accede ni almacena información de pago. Toda la transacción es manejada directamente por Google según sus políticas de seguridad.</p>
 
-    <h2>5. Notificaciones locales</h2>
-    <p>Las notificaciones de recordatorio diario son generadas localmente en tu dispositivo. No requieren conexión a internet ni envío de datos a ningún servidor.</p>
+    <h2 data-es="5. Notificaciones locales" data-en="5. Local notifications">5. Notificaciones locales</h2>
+    <p data-es="Las notificaciones de recordatorio diario son generadas localmente en tu dispositivo. No requieren conexión a internet ni envío de datos a ningún servidor." data-en="Daily reminder notifications are generated locally on your device. They do not require an internet connection or send data to any server.">Las notificaciones de recordatorio diario son generadas localmente en tu dispositivo. No requieren conexión a internet ni envío de datos a ningún servidor.</p>
 
-    <h2>6. Funcionamiento offline</h2>
-    <p>Momento Zen funciona completamente sin conexión a internet. Una vez instalada, no requiere ni realiza ninguna comunicación con servidores externos para sus funciones principales.</p>
+    <h2 data-es="6. Funcionamiento offline" data-en="6. Offline use">6. Funcionamiento offline</h2>
+    <p data-es="Momento Zen funciona completamente sin conexión a internet. Una vez instalada, no requiere ni realiza ninguna comunicación con servidores externos para sus funciones principales." data-en="Momento Zen works completely offline. Once installed, it neither requires nor makes any communication with external servers for its core features.">Momento Zen funciona completamente sin conexión a internet. Una vez instalada, no requiere ni realiza ninguna comunicación con servidores externos para sus funciones principales.</p>
 
-    <h2>7. Menores de edad</h2>
-    <p>Momento Zen no está dirigida a menores de 13 años. No recopilamos intencionalmente información de menores. Si sos padre/madre y creés que tu hijo ha proporcionado información, contactanos.</p>
+    <h2 data-es="7. Menores de edad" data-en="7. Children">7. Menores de edad</h2>
+    <p data-es="Momento Zen no está dirigida a menores de 13 años. No recopilamos intencionalmente información de menores. Si sos padre/madre y creés que tu hijo ha proporcionado información, contactanos." data-en="Momento Zen is not directed at children under 13. We do not knowingly collect information from children. If you are a parent and believe your child has provided information, please contact us.">Momento Zen no está dirigida a menores de 13 años. No recopilamos intencionalmente información de menores. Si sos padre/madre y creés que tu hijo ha proporcionado información, contactanos.</p>
 
-    <h2>8. Cambios a esta política</h2>
-    <p>Si realizamos cambios significativos a esta política, lo comunicaremos a través de una actualización de la app. La fecha de "última actualización" al inicio de este documento siempre reflejará la versión vigente.</p>
+    <h2 data-es="8. Cambios a esta política" data-en="8. Changes to this policy">8. Cambios a esta política</h2>
+    <p data-es="Si realizamos cambios significativos a esta política, lo comunicaremos a través de una actualización de la app. La fecha de &quot;última actualización&quot; al inicio de este documento siempre reflejará la versión vigente." data-en="If we make significant changes to this policy, we will announce them through an app update. The &quot;last updated&quot; date at the top of this document will always reflect the current version.">Si realizamos cambios significativos a esta política, lo comunicaremos a través de una actualización de la app. La fecha de "última actualización" al inicio de este documento siempre reflejará la versión vigente.</p>
 
-    <h2>9. Contacto</h2>
-    <p>¿Tenés preguntas sobre privacidad? Escribinos:</p>
+    <h2 data-es="9. Contacto" data-en="9. Contact">9. Contacto</h2>
+    <p data-es="¿Tenés preguntas sobre privacidad? Escribinos:" data-en="Questions about privacy? Write to us:">¿Tenés preguntas sobre privacidad? Escribinos:</p>
     <div class="highlight">
       📧 <a href="mailto:pewma@calfuniarki.com">pewma@calfuniarki.com</a><br>
       🌐 <a href="https://calfuniarki.com">calfuniarki.com</a><br>
@@ -220,8 +232,9 @@
   </div>
 
   <footer>
-    © 2026 Calfuniarki · Momento Zen · <a href="index.html">Volver al inicio</a>
+    © 2026 Calfuniarki · Momento Zen · <a href="index.html" data-es="Volver al inicio" data-en="Back to home">Volver al inicio</a>
   </footer>
 
+  <script src="../i18n.js"></script>
 </body>
 </html>
