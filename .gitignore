@@ -1,0 +1,4 @@
+# Archivos de trabajo que no se publican
+.claude/
+*.py
+.DS_Store
