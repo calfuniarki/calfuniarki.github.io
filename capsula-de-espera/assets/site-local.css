@@ -52,7 +52,9 @@ body {
 }
 a { color: var(--blue); text-decoration:none; transition: color .25s var(--ease) }
 a:hover { color: #4DA3FF }
-img { max-width:100%; display:block }
+img { max-width:100%; height:auto; display:block }
+picture { display:contents }
+picture source { display:none }
 ul { list-style: none }
 
 /* --- Layout --- */
@@ -538,3 +540,10 @@ main, .site-footer { position:relative; z-index:1 }
 .lang-btn.active { opacity:1; font-weight:700; font-style:normal; }
 
 .copy.credit { margin-top:.25rem; opacity:.6; font-size:.8em; }
+.copy.credit a { color:inherit; text-decoration:underline; text-underline-offset:2px }
+.copy.credit a:hover { color:var(--gold) }
+
+/* Índice de secciones (Desarrollos) */
+.indice { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.75rem }
+#apps { padding-bottom:0 }
+#apps + .section { border-top:0; padding-top:2rem }

@@ -13,6 +13,8 @@
       var t = el.dataset[lang];
       if (t) el.innerHTML = t;
     });
+    /* Año del pie: va después de los textos, que se reescriben en cada cambio de idioma */
+    document.querySelectorAll('.year').forEach(function (y) { y.textContent = new Date().getFullYear(); });
   }
   document.querySelectorAll('.lang-btn').forEach(function (b) {
     b.addEventListener('click', function () { set(b.dataset.lang); });

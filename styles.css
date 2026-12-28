@@ -4,7 +4,16 @@
    ============================================================ */
 
 /* --- Fonts --- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+/* Inter y Playfair Display (licencia OFL), alojadas en /fonts/ */
+@font-face{font-family:'Inter';font-style:normal;font-weight:300;font-display:swap;src:url('fonts/inter-latin-300-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/inter-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/playfair-display-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/playfair-display-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/playfair-display-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/playfair-display-latin-400-italic.woff2') format('woff2')}
 
 /* --- Custom Properties --- */
 :root {
@@ -42,7 +51,9 @@ body {
 }
 a { color: var(--blue); text-decoration:none; transition: color .25s var(--ease) }
 a:hover { color: #4DA3FF }
-img { max-width:100%; display:block }
+img { max-width:100%; height:auto; display:block }
+picture { display:contents }
+picture source { display:none }
 ul { list-style: none }
 
 /* --- Layout --- */
@@ -528,3 +539,10 @@ main, .site-footer { position:relative; z-index:1 }
 .lang-btn.active { opacity:1; font-weight:700; font-style:normal; }
 
 .copy.credit { margin-top:.25rem; opacity:.6; font-size:.8em; }
+.copy.credit a { color:inherit; text-decoration:underline; text-underline-offset:2px }
+.copy.credit a:hover { color:var(--gold) }
+
+/* Índice de secciones (Desarrollos) */
+.indice { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.75rem }
+#apps { padding-bottom:0 }
+#apps + .section { border-top:0; padding-top:2rem }
