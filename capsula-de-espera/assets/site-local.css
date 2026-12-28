@@ -52,7 +52,8 @@ body {
 }
 a { color: var(--blue); text-decoration:none; transition: color .25s var(--ease) }
 a:hover { color: #4DA3FF }
-img { max-width:100%; display:block }
+img { max-width:100%; height:auto; display:block }
+picture { display:contents }
 ul { list-style: none }
 
 /* --- Layout --- */
