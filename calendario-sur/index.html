@@ -513,8 +513,8 @@
       <a href="https://www.instagram.com/calfuniarki/" target="_blank" rel="noopener">Instagram</a>
     </div>
     <p class="brand">Calfu<span>niarki</span> · <span data-es="Crear es creer" data-en="To create is to believe">Crear es creer</span> · El Bolsón, Patagonia</p>
-    <p class="copy">&copy; 2026 Germán Burgos. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
-    <p class="copy credit" data-es="Sitio desarrollado por PUEL Estudio" data-en="Website developed by PUEL Estudio">Sitio desarrollado por PUEL Estudio</p>
+    <p class="copy">&copy; <span class="year">2026</span> Germán Burgos. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+    <p class="copy credit" data-es="Sitio desarrollado por &lt;a href=&quot;https://puel.com.ar&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;PUEL Estudio&lt;/a&gt;" data-en="Website developed by &lt;a href=&quot;https://puel.com.ar&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;PUEL Estudio&lt;/a&gt;">Sitio desarrollado por <a href="https://puel.com.ar" target="_blank" rel="noopener">PUEL Estudio</a></p>
   </div>
 </footer>
 
@@ -544,24 +544,7 @@
   document.getElementById('lb-close').addEventListener('click', closeLb);
   overlay.addEventListener('click', e => { if (e.target === overlay) closeLb(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
-
-  // === LANGUAGE SWITCHER ===
-  const STORAGE_KEY = 'calfuniarki-lang';
-  function setLang(lang) {
-    localStorage.setItem(STORAGE_KEY, lang);
-    document.documentElement.lang = lang;
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.lang === lang);
-    });
-    document.querySelectorAll('[data-es][data-en]').forEach(el => {
-      const text = el.dataset[lang];
-      if (text) el.innerHTML = text;
-    });
-  }
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => setLang(btn.dataset.lang));
-  });
-  setLang(localStorage.getItem(STORAGE_KEY) || 'es');
 </script>
+<script src="../i18n.js"></script>
 </body>
 </html>

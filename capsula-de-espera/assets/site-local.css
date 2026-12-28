@@ -538,6 +538,8 @@ main, .site-footer { position:relative; z-index:1 }
 .lang-btn.active { opacity:1; font-weight:700; font-style:normal; }
 
 .copy.credit { margin-top:.25rem; opacity:.6; font-size:.8em; }
+.copy.credit a { color:inherit; text-decoration:underline; text-underline-offset:2px }
+.copy.credit a:hover { color:var(--gold) }
 
 /* Índice de secciones (Desarrollos) */
 .indice { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.75rem }
